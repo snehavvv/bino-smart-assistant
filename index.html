@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bino - Search on WhatsApp</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="container">
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="glitch" data-text="Bino">Bino</h1>
+                <p class="subtitle">The web is now just a text away.</p>
+                <p class="description">Stop switching apps. Just text <strong>Bino</strong> on WhatsApp to find anything, instantly.</p>
+                
+                <div class="cta-group">
+                    <a href="https://wa.me/YOUR_NUMBER_HERE" class="btn btn-primary">Start Chatting</a>
+                    <a href="#demo" class="btn btn-secondary">See how it works</a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="phone-frame">
+                    <div class="notch"></div>
+                    <div class="screen">
+                        <div class="chat-header">
+                            <div class="avatar">B</div>
+                            <div class="chat-info">
+                                <span class="name">Bino</span>
+                                <span class="status">online</span>
+                            </div>
+                        </div>
+                        <div class="chat-messages" id="chat-demo">
+                            <!-- Messages will be injected by JS -->
+                        </div>
+                        <div class="chat-input-area">
+                            <div class="placeholder-input">Type a message...</div>
+                            <div class="send-btn">➤</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features" id="demo">
+            <h2>Generate a Deep Link</h2>
+            <p>Create a magic link that opens WhatsApp with your search query pre-filled.</p>
+            
+            <div class="generator-card">
+                <input type="text" id="queryInput" placeholder="e.g. Best pizza in New York">
+                <button id="surpriseBtn" title="Surprise Me!" class="icon-btn">🎲</button>
+            </div>
+            
+            <button id="generateBtn" class="primary-btn">Create Link</button>
+            
+            <div class="result-area hidden" id="resultArea">
+                <p>Share this link:</p>
+                <div class="link-box">
+                    <span id="generatedLink">https://wa.me/...</span>
+                    <button id="copyBtn">Copy</button>
+                </div>
+                <div id="qrcode"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Bino Search. Hack the planet.</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
